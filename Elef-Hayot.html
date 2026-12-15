@@ -128,6 +128,34 @@ footer b{font-size:17px}
  .downloads svg{width:19px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.animal b{transition:none}}
+
+.license{background:#eaf3df;border-radius:18px;margin:14px 0;padding:16px 22px;display:flex;align-items:center;gap:14px;justify-content:space-between}
+.license strong{font-size:18px}
+.license p,#quote p{margin:5px 0 0;color:var(--sub);line-height:1.5}
+.license button,#quote .send{background:var(--green);color:white;border:0;border-radius:12px;padding:13px 20px;font-weight:bold;white-space:nowrap}
+.license button:hover,#quote .send:hover{background:#114e45}
+#quote{color:var(--ink);background:#fffef8;border:0;border-radius:24px;padding:24px;width:min(94vw,580px);max-height:90dvh}
+#quote::backdrop{background:#102f32a6}
+#quote header{display:flex;align-items:center;justify-content:space-between}
+#quote h2{font-size:23px;margin:0}
+#quote .close{background:#ecf3e1;color:var(--green);font-size:26px;width:40px;height:40px;border:0;border-radius:50%}
+#quote form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+#quote label{font-weight:bold}
+#quote label span{font-weight:normal;color:var(--sub)}
+#quote label input,#quote textarea{display:block;width:100%;font:normal 16px Arial;color:inherit;background:white;border:1px solid #9cb7aa;border-radius:10px;padding:11px;margin-top:6px}
+#quote textarea{resize:vertical;min-height:86px}
+#quote .wide,#quote .send{grid-column:1/-1}
+#quote .privacy{font-size:14px;margin:0}
+#quote .send:disabled{opacity:.65;cursor:wait}
+#quoteStatus{font-weight:bold;color:var(--green)}
+#quoteStatus:empty,#quote form[hidden]{display:none}
+#quoteStatus.error{color:#9d3329}
+@media(max-width:630px){
+ .license{align-items:stretch;flex-direction:column;padding:16px}
+ #quote{padding:17px}
+ #quote form{grid-template-columns:1fr;gap:10px}
+ #quote h2{font-size:20px}
+}
 </style>
 </head>
 <body>
@@ -169,6 +197,27 @@ footer b{font-size:17px}
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V16M7 11L12 16L17 11M4 15V19Q4 21 6 21H18Q20 21 20 19V15"/></svg>
   </a>
 </section>
+<section class="license" id="licensing" aria-label="רישוי מסחרי">
+  <div><strong>רישיון מסחרי לחברות גדולות</strong>
+  <p>מחזור ההכנסות השנתי של החברה עולה על 10 מיליון דולר? פנו אלינו לקבלת הצעה לשני הגופנים.</p></div>
+  <button type="button" id="askQuote" aria-haspopup="dialog" aria-controls="quote">לקבלת הצעת מחיר</button>
+</section>
+<dialog id="quote" aria-labelledby="quoteTitle">
+  <header><h2 id="quoteTitle">הצעת מחיר לאלף חיות</h2>
+  <button class="close" type="button" aria-label="סגירה">×</button></header>
+  <form method="post" action="https://formspree.io/f/xoewwoqz">
+    <label>שם החברה<input name="company" autocomplete="organization" maxlength="120" required pattern=".*\S.*"></label>
+    <label>שם איש הקשר<input name="name" autocomplete="name" maxlength="100" required pattern=".*\S.*"></label>
+    <label>כתובת מייל לחזרה<input name="email" type="email" autocomplete="email" dir="ltr" required maxlength="254"></label>
+    <label>אתר החברה <span>(רשות)</span><input name="website" type="text" inputmode="url" autocomplete="url" dir="ltr" maxlength="300" placeholder="example.com"></label>
+    <label class="wide">איך תרצו להשתמש בגופנים?<textarea name="message" placeholder="למשל, בסדרת ספרי ילדים או באתר החברה" required maxlength="2000" rows="3"></textarea></label>
+    <input name="_gotcha" type="text" hidden tabindex="-1" autocomplete="off">
+    <input type="hidden" name="subject" value="אלף חיות · בקשת הצעת מחיר">
+    <p class="wide privacy">הפרטים יועברו באמצעות Formspree לצורך מענה לפנייה בלבד.</p>
+    <button class="send" type="submit" disabled>שליחת הבקשה</button>
+  </form>
+  <p id="quoteStatus" role="status" aria-live="polite" tabindex="-1"></p>
+</dialog>
 <div class="section-title" id="letters"><h2>לוח האותיות</h2><p>לחיצה על אות תציג את שם החיה בגופן למעלה.</p></div>
 <div class="animals">
 <button class="animal" data-value="אריה" aria-label="א אריה"><b>א</b><span>אריה</span></button><button class="animal" data-value="ברווז" aria-label="ב ברווז"><b>ב</b><span>ברווז</span></button><button class="animal" data-value="ג׳ירפה" aria-label="ג ג׳ירפה"><b>ג</b><span>ג׳ירפה</span></button><button class="animal" data-value="דג" aria-label="ד דג"><b>ד</b><span>דג</span></button><button class="animal" data-value="היפופוטם" aria-label="ה היפופוטם"><b>ה</b><span>היפופוטם</span></button><button class="animal" data-value="וומבט" aria-label="ו וומבט"><b>ו</b><span>וומבט</span></button><button class="animal" data-value="זברה" aria-label="ז זברה"><b>ז</b><span>זברה</span></button><button class="animal" data-value="חתול" aria-label="ח חתול"><b>ח</b><span>חתול</span></button><button class="animal" data-value="טווס" aria-label="ט טווס"><b>ט</b><span>טווס</span></button><button class="animal" data-value="ינשוף" aria-label="י ינשוף"><b>י</b><span>ינשוף</span></button><button class="animal" data-value="כלב" aria-label="כ כלב"><b>כ</b><span>כלב</span></button><button class="animal" data-value="לווייתן" aria-label="ל לווייתן"><b>ל</b><span>לווייתן</span></button><button class="animal" data-value="מדוזה" aria-label="מ מדוזה"><b>מ</b><span>מדוזה</span></button><button class="animal" data-value="נחש" aria-label="נ נחש"><b>נ</b><span>נחש</span></button><button class="animal" data-value="סרטן" aria-label="ס סרטן"><b>ס</b><span>סרטן</span></button><button class="animal" data-value="עכבר" aria-label="ע עכבר"><b>ע</b><span>עכבר</span></button><button class="animal" data-value="פיל" aria-label="פ פיל"><b>פ</b><span>פיל</span></button><button class="animal" data-value="ציפור" aria-label="צ ציפור"><b>צ</b><span>ציפור</span></button><button class="animal" data-value="קוף" aria-label="ק קוף"><b>ק</b><span>קוף</span></button><button class="animal" data-value="ראם" aria-label="ר ראם"><b>ר</b><span>ראם</span></button><button class="animal" data-value="שועל" aria-label="ש שועל"><b>ש</b><span>שועל</span></button><button class="animal" data-value="תנין" aria-label="ת תנין"><b>ת</b><span>תנין</span></button><button class="animal" data-value="כלב" aria-label="ך כלב"><b>ך</b><span>ך סופית</span></button><button class="animal" data-value="מדוזה" aria-label="ם מדוזה"><b>ם</b><span>ם סופית</span></button><button class="animal" data-value="נחש" aria-label="ן נחש"><b>ן</b><span>ן סופית</span></button><button class="animal" data-value="פיל" aria-label="ף פיל"><b>ף</b><span>ף סופית</span></button><button class="animal" data-value="ציפור" aria-label="ץ ציפור"><b>ץ</b><span>ץ סופית</span></button>
@@ -228,6 +277,43 @@ save.onclick=async()=>{
    tip.textContent='התמונה מוכנה להורדה בגודל '+canvas.width+' × '+canvas.height+' פיקסלים עם רקע שקוף.';
  },'image/png');
 };
+
+(()=>{
+ const dialog=document.getElementById('quote'), form=dialog.querySelector('form');
+ const send=form.querySelector('.send'), status=document.getElementById('quoteStatus');
+ const endpoint=form.getAttribute('action');
+ if(endpoint) send.disabled=false;
+ else status.textContent='הטופס עדיין לא מחובר לשליחה.';
+ document.getElementById('askQuote').onclick=()=>{
+   if(form.hidden){form.hidden=false;status.textContent='';}
+   dialog.showModal();
+ };
+ dialog.querySelector('.close').onclick=()=>dialog.close();
+ form.addEventListener('submit',async event=>{
+   event.preventDefault();
+   if(!endpoint || send.disabled)return;
+   const details=new FormData(form);
+   if(!details.get('message').trim()){
+     status.className='error';status.textContent='נא לתאר את השימוש המבוקש.';form.elements.message.focus();return;
+   }
+   send.disabled=true;send.textContent='שולחים…';
+   status.className='';status.textContent='';
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+   try{
+     const response=await fetch(endpoint,{method:'POST',body:details,headers:{Accept:'application/json'},credentials:'omit',redirect:'error',signal:controller.signal});
+     const result=await response.json();
+     if(!response.ok || !result.ok)throw new Error();
+     form.reset();form.hidden=true;
+     status.textContent='תודה! הבקשה התקבלה. נחזור אליכם לכתובת שמסרתם.';
+   }catch{
+     status.className='error';
+     status.textContent='לא התקבל אישור שליחה. הפרטים נשמרו בטופס ואפשר לנסות שוב.';
+   }finally{
+     clearTimeout(timer);send.disabled=false;send.textContent='שליחת הבקשה';
+     if(dialog.open)status.focus();
+   }
+ });
+})();
 </script>
 </body>
 </html>
