@@ -1,43 +1,47 @@
-# רישיון הגופנים אלף חיות · גרסה 1.0
+# Elef Hayot Font License · Version 1.0
 
-15 בדצמבר 2026
+15 December 2026
 
-## 1. על מה חל הרישיון
+Elef Hayot uses a custom Revenue-Based Licensing model.
 
-בעלי הזכויות בגופנים אלף חיות מעניקים רישיון עולמי, לא בלעדי, לפי התנאים שלהלן. הרישיון חל על שני הגופנים Elef Hayot ו־Elef Hayot Color, לרבות קובצי TTF ו־WOFF2, עותקים המוטמעים בדף ההתנסות וגרסאות ששונו. הוא אינו מעניק רישיון נפרד לקוד האתר או לתכנים אחרים במאגר.
+This English text is the official license. In the event of a discrepancy between this text and a translation, the English text prevails.
 
-## 2. מי רשאי להשתמש בחינם
+## 1. Scope
 
-שימוש אישי שאינו מסחרי מותר בחינם. מוסדות חינוך וארגונים ללא מטרות רווח רשאים להשתמש בגופנים בחינם לצורכיהם שלהם, ללא מגבלת הכנסות.
+The rights holders of the Elef Hayot fonts grant a worldwide, non-exclusive license under the terms below. This license covers both Elef Hayot and Elef Hayot Color, including TTF and WOFF2 files, copies embedded in the demo page and modified versions. It grants no separate license to the website code or other repository content.
 
-שימוש עסקי, לרבות של עצמאים, מותר בחינם כאשר מחזור ההכנסות השנתי של העסק ושל הקבוצה שאליה הוא משתייך הוא עד 10,000,000 דולר ארה״ב, כולל הסכום הזה.
+## 2. Free use
 
-## 3. מתי נדרש רישיון בתשלום
+Personal, non-commercial use is free. Educational institutions and nonprofit organizations may use the fonts free of charge for their own purposes, regardless of revenue.
 
-עסק שמחזור ההכנסות הקובע שלו עולה על 10,000,000 דולר ארה״ב צריך לקבל מראש רישיון מסחרי נפרד בתשלום לשימוש עסקי בגופנים. מותר להתנסות בגופנים בדף ההתנסות בחינם לצורך הערכה פנימית. שליחת בקשה להצעת מחיר אינה אישור לשימוש מסחרי.
+Business use, including use by self-employed individuals, is free if the annual revenue of the business and its group, calculated under Section 4, is at or below USD 10,000,000. The threshold is inclusive.
 
-בעבודה עבור לקוח, לרבות באמצעות מעצב, משרד פרסום או קבלן משנה, הזכאות נקבעת לפי הלקוח הסופי שעבורו נעשית העבודה. רישיון הלקוח מכסה את נותני השירות רק לצורך העבודה עבורו ובכפוף לתנאיו. כך, מעצב עצמאי המכין קמפיין לרשת גדולה צריך לוודא שלרשת יש רישיון מתאים.
+## 3. When a paid license is required
 
-## 4. איך מחשבים את המחזור
+A business whose applicable annual revenue exceeds USD 10,000,000 must obtain a separate paid commercial license before using the fonts for business purposes. The fonts may be tried free of charge on the demo page for internal evaluation. Requesting a quote does not authorize commercial use.
 
-המחזור הקובע הוא סך ההכנסות מכל הפעילויות בעולם לפני ניכוי הוצאות בשנת הכספים האחרונה שהסתיימה. בקבוצה מחשבים מחזור מאוחד של העסק, חברות השולטות בו, חברות בשליטתו וחברות בשליטה משותפת עם העסק, במישרין או בעקיפין, תוך ביטול עסקאות פנימיות. הכנסות במטבע אחר מומרות לדולר לפי שער החליפין הממוצע לאותה תקופה שמפרסם הבנק המרכזי הרלוונטי.
+For client work, including work performed by a designer, advertising agency or subcontractor, eligibility depends on the end client for whom the work is performed. The client's license covers service providers only for work they perform for that client and subject to its terms. For example, a freelance designer preparing a campaign for a large retail chain must ensure that the chain has the appropriate license.
 
-עד לסיום שנת הכספים הראשונה מחשבים את ההכנסות המצטברות מתחילת הפעילות. בודקים את הזכאות מחדש בסיום כל שנת כספים. לאחר חציית הסף נדרש רישיון בתשלום להמשך השימוש העסקי. אין חיוב למפרע על שימוש שנעשה כדין בתקופת הזכאות, ואפשר להמשיך להציג ולהפיץ תוצרים מוגמרים שנוצרו כדין ואינם כוללים קובץ גופן לשימוש חוזר.
+## 4. Calculating revenue
 
-## 5. שימושים ותוצרים
+Use total worldwide revenue from all activities before deducting expenses for the most recently completed fiscal year. For a group, consolidate the revenue of the business and all entities that directly or indirectly control it, are controlled by it or are under common control with it. Eliminate transactions within the group. Convert revenue in other currencies to US dollars using the average exchange rate for the same period published by the relevant central bank.
 
-בכפוף לזכאות לפי רישיון זה, מותר להוריד, להתקין, להעתיק, לשנות ולהטמיע את הגופנים במסמכים, באתרים וביישומים. מותר ליצור, לפרסם ולמכור תוצרים כגון ספרים, סמלים, כרזות, חולצות ותמונות, לרבות כיתוב שנשמר כתמונה מדף ההתנסות.
+Until the end of the first fiscal year, use cumulative revenue since operations began. Reassess eligibility at the end of each fiscal year. Once the threshold is exceeded, continued business use requires a paid license. No retroactive fees apply to lawful use during a period of eligibility. Completed works lawfully created during that period may continue to be displayed and distributed if they contain no reusable font file.
 
-אין חובה לתת קרדיט בתוצרים או להחיל עליהם את רישיון הגופנים. קובץ גופן הנכלל בתוצר ונגיש לשימוש חוזר כפוף לתנאי ההפצה שלהלן.
+## 5. Permitted uses and finished works
 
-## 6. הפצה ושינויים
+Subject to eligibility under this license, you may download, install, copy and modify the fonts and embed them in documents, websites and applications. You may create, publish and sell works such as books, logos, posters, T-shirts and images, including lettering saved as an image from the demo page.
 
-מותר להפיץ את קובצי הגופנים, במקור או לאחר שינוי, רק באותם תנאים, כולל סף ההכנסות. יש לצרף את נוסח הרישיון המלא לקבצים או להטמיע אותו בהם, לשמור על הודעות הזכויות והרישוי ולציין בבירור שינויים שבוצעו. כל מקבל עותק נדרש לעמוד בתנאי הזכאות החלים עליו. אין להציג גרסה ששונתה כגרסה מקורית של אלף חיות.
+You need not credit the fonts in those works or apply this license to the works themselves. Any font file included in a work and available for reuse is subject to the redistribution terms below.
 
-## 7. זכויות ובקשות לרישיון מסחרי
+## 6. Redistribution and modifications
 
-הזכויות שלא הוענקו במפורש נשמרות לבעליהן. הרישיון אינו מגביל שימוש המותר לפי דין ללא צורך ברשות. אם נחתם הסכם מסחרי נפרד, תנאיו גוברים לגבי השימושים המכוסים בו במקרה של סתירה.
+You may redistribute original or modified font files only under these same terms, including the revenue threshold. Include the full license text with the files or embed it in them, retain all rights and licensing notices and clearly identify any changes made. Each recipient must meet the eligibility requirements applicable to them. You may not present a modified version as an original release of Elef Hayot.
 
-לבקשת הצעת מחיר פונים דרך הטופס בדף ההתנסות.
+## 7. Reserved rights and commercial inquiries
+
+The rights holders reserve all rights not expressly granted. This license does not restrict uses permitted by law without permission. In the event of a conflict, a separate signed commercial agreement prevails for the uses it covers.
+
+To request a quote, use the form on the demo page.
 
 https://shakeapp1.github.io/elef-hayot/#licensing
