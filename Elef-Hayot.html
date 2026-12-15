@@ -99,12 +99,40 @@ footer b{font-size:17px}
  .animal b{font-size:18vw}.animal span{font-size:15px}
  footer{gap:8px}footer b{width:100%;text-align:center}footer button{font-size:16px}
 }
+
+.downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0 0}
+.downloads a{display:flex;align-items:center;gap:16px;padding:14px 20px;background:#fffef8;color:var(--ink);border:1px solid #d6d9bd;border-radius:20px;text-decoration:none;transition:background .16s,border-color .16s}
+.downloads a:hover,.downloads a:focus-visible{background:#f3faed;border-color:#70a48d}
+.downloads .sample{font:normal 60px/1 Wild;flex:0 0 49px;text-align:center}
+.downloads .outline{font-family:Line}
+.downloads strong{display:block;font-size:18px;line-height:1.35}
+.downloads small{display:block;font-size:14px;color:var(--sub);direction:ltr;text-align:right;margin-top:3px}
+.downloads svg{color:var(--green);margin-inline-start:auto;width:22px;height:22px;flex-shrink:0}
+.credit{flex:0 0 100%;text-align:center;color:var(--sub);margin:8px 0 0;font-size:15px;line-height:1.5}
+.credit bdi{font-weight:700}
+@media(max-width:800px){
+ .downloads{gap:10px}
+ .downloads a{gap:10px;padding:12px}
+ .downloads strong{font-size:16px}
+ .downloads .sample{font-size:50px;flex-basis:40px}
+}
+@media(max-width:630px){
+ .downloads{grid-template-columns:1fr;margin-top:18px}
+ .downloads a{border-radius:16px;padding:10px 14px;gap:12px}
+ .downloads small{font-size:13px}
+}
+@media(max-width:350px){
+ .downloads a{padding:10px;gap:8px}
+ .downloads strong{font-size:15px}
+ .downloads .sample{font-size:45px;flex-basis:36px}
+ .downloads svg{width:19px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.animal b{transition:none}}
 </style>
 </head>
 <body>
 <main>
-<nav><h1><i><svg viewBox="-105 -105 210 210" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path transform="rotate(-18)" d="M-44.0 15.0Q-24.21 -13.65 -2.52 -15.17Q17.44 -16.56 39.0 5.0Q68.76 42.2 60.85 53.85Q54.95 62.56 28.0 57.0Q1.0 47.0 -34.0 60.0Q-51.57 59.58 -56.19 51.63Q-62.61 40.59 -44.0 15.0ZM-7.66 -45.69C-4.01 -32.94 -8.36 -20.52 -17.38 -17.93C-26.41 -15.34 -36.69 -23.57 -40.34 -36.31C-43.99 -49.06 -39.64 -61.48 -30.62 -64.07C-21.59 -66.66 -11.31 -58.43 -7.66 -45.69ZM38.5 -37.89C35.29 -25.03 25.3 -16.44 16.19 -18.71C7.08 -20.98 2.3 -33.25 5.5 -46.11C8.71 -58.97 18.7 -67.56 27.81 -65.29C36.92 -63.02 41.7 -50.75 38.5 -37.89ZM75.42 -0.29C68.2 10.83 56.34 15.94 48.93 11.13C41.52 6.32 41.36 -6.6 48.58 -17.71C55.8 -28.83 67.66 -33.94 75.07 -29.13C82.48 -24.32 82.64 -11.4 75.42 -0.29ZM-49.74 -17.95C-42.63 -7.42 -42.81 5.13 -50.14 10.07C-57.46 15.01 -69.16 10.48 -76.26 -0.05C-83.37 -10.58 -83.19 -23.13 -75.86 -28.07C-68.54 -33.01 -56.84 -28.48 -49.74 -17.95Z" fill="#FFF3CE"/></svg></i>אלף חיות<span>גופן עברי מאויר</span></h1><div class="links"><a class="letters-link" href="#letters">לוח האותיות <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V20M6 14L12 20L18 14"/></svg></a><a class="font-download" href="https://github.com/shakeapp1/elef-hayot/archive/refs/heads/main.zip" title="הורדת שתי גרסאות הגופן וקובצי ההדגמה בחבילת ZIP"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V16M7 11L12 16L17 11M4 15V19Q4 21 6 21H18Q20 21 20 19V15"/></svg>הורדת הגופן</a></div></nav>
+<nav><h1><i><svg viewBox="-105 -105 210 210" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path transform="rotate(-18)" d="M-44.0 15.0Q-24.21 -13.65 -2.52 -15.17Q17.44 -16.56 39.0 5.0Q68.76 42.2 60.85 53.85Q54.95 62.56 28.0 57.0Q1.0 47.0 -34.0 60.0Q-51.57 59.58 -56.19 51.63Q-62.61 40.59 -44.0 15.0ZM-7.66 -45.69C-4.01 -32.94 -8.36 -20.52 -17.38 -17.93C-26.41 -15.34 -36.69 -23.57 -40.34 -36.31C-43.99 -49.06 -39.64 -61.48 -30.62 -64.07C-21.59 -66.66 -11.31 -58.43 -7.66 -45.69ZM38.5 -37.89C35.29 -25.03 25.3 -16.44 16.19 -18.71C7.08 -20.98 2.3 -33.25 5.5 -46.11C8.71 -58.97 18.7 -67.56 27.81 -65.29C36.92 -63.02 41.7 -50.75 38.5 -37.89ZM75.42 -0.29C68.2 10.83 56.34 15.94 48.93 11.13C41.52 6.32 41.36 -6.6 48.58 -17.71C55.8 -28.83 67.66 -33.94 75.07 -29.13C82.48 -24.32 82.64 -11.4 75.42 -0.29ZM-49.74 -17.95C-42.63 -7.42 -42.81 5.13 -50.14 10.07C-57.46 15.01 -69.16 10.48 -76.26 -0.05C-83.37 -10.58 -83.19 -23.13 -75.86 -28.07C-68.54 -33.01 -56.84 -28.48 -49.74 -17.95Z" fill="#FFF3CE"/></svg></i>אלף חיות<span>גופן עברי מאויר</span></h1><div class="links"><a class="letters-link" href="#letters">לוח האותיות <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V20M6 14L12 20L18 14"/></svg></a><a class="font-download" href="https://github.com/shakeapp1/elef-hayot/archive/refs/heads/main.zip" title="הורדת שתי גרסאות הגופן וקובצי ההדגמה בחבילת ZIP"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V16M7 11L12 16L17 11M4 15V19Q4 21 6 21H18Q20 21 20 19V15"/></svg>הורדת החבילה</a></div></nav>
 <section class="stage" aria-label="התנסות בגופן" id="top">
 <svg class="fern" viewBox="0 0 250 230" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <path d="M-19 4 Q50 103 159 220" stroke="#218675" stroke-width="6" stroke-linecap="round"/>
@@ -129,11 +157,25 @@ footer b{font-size:17px}
 </div>
 <p id="tip" role="status">הקלידו בעברית ושמרו את הכיתוב כתמונת PNG עם רקע שקוף.</p>
 </section>
+<section class="downloads" aria-label="הורדת גופנים בנפרד">
+  <a href="./ElefHayotColor-Regular.ttf" download="ElefHayotColor-Regular.ttf" type="font/ttf">
+    <span class="sample" aria-hidden="true">א</span>
+    <span><strong>הורדת הגופן הצבעוני</strong><small lang="en">Elef Hayot Color · TTF</small></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V16M7 11L12 16L17 11M4 15V19Q4 21 6 21H18Q20 21 20 19V15"/></svg>
+  </a>
+  <a href="./ElefHayot-Regular.ttf" download="ElefHayot-Regular.ttf" type="font/ttf">
+    <span class="sample outline" aria-hidden="true">א</span>
+    <span><strong>הורדת גופן קווי מתאר</strong><small lang="en">Elef Hayot · TTF</small></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V16M7 11L12 16L17 11M4 15V19Q4 21 6 21H18Q20 21 20 19V15"/></svg>
+  </a>
+</section>
 <div class="section-title" id="letters"><h2>לוח האותיות</h2><p>לחיצה על אות תציג את שם החיה בגופן למעלה.</p></div>
 <div class="animals">
 <button class="animal" data-value="אריה" aria-label="א אריה"><b>א</b><span>אריה</span></button><button class="animal" data-value="ברווז" aria-label="ב ברווז"><b>ב</b><span>ברווז</span></button><button class="animal" data-value="ג׳ירפה" aria-label="ג ג׳ירפה"><b>ג</b><span>ג׳ירפה</span></button><button class="animal" data-value="דג" aria-label="ד דג"><b>ד</b><span>דג</span></button><button class="animal" data-value="היפופוטם" aria-label="ה היפופוטם"><b>ה</b><span>היפופוטם</span></button><button class="animal" data-value="וומבט" aria-label="ו וומבט"><b>ו</b><span>וומבט</span></button><button class="animal" data-value="זברה" aria-label="ז זברה"><b>ז</b><span>זברה</span></button><button class="animal" data-value="חתול" aria-label="ח חתול"><b>ח</b><span>חתול</span></button><button class="animal" data-value="טווס" aria-label="ט טווס"><b>ט</b><span>טווס</span></button><button class="animal" data-value="ינשוף" aria-label="י ינשוף"><b>י</b><span>ינשוף</span></button><button class="animal" data-value="כלב" aria-label="כ כלב"><b>כ</b><span>כלב</span></button><button class="animal" data-value="לווייתן" aria-label="ל לווייתן"><b>ל</b><span>לווייתן</span></button><button class="animal" data-value="מדוזה" aria-label="מ מדוזה"><b>מ</b><span>מדוזה</span></button><button class="animal" data-value="נחש" aria-label="נ נחש"><b>נ</b><span>נחש</span></button><button class="animal" data-value="סרטן" aria-label="ס סרטן"><b>ס</b><span>סרטן</span></button><button class="animal" data-value="עכבר" aria-label="ע עכבר"><b>ע</b><span>עכבר</span></button><button class="animal" data-value="פיל" aria-label="פ פיל"><b>פ</b><span>פיל</span></button><button class="animal" data-value="ציפור" aria-label="צ ציפור"><b>צ</b><span>ציפור</span></button><button class="animal" data-value="קוף" aria-label="ק קוף"><b>ק</b><span>קוף</span></button><button class="animal" data-value="ראם" aria-label="ר ראם"><b>ר</b><span>ראם</span></button><button class="animal" data-value="שועל" aria-label="ש שועל"><b>ש</b><span>שועל</span></button><button class="animal" data-value="תנין" aria-label="ת תנין"><b>ת</b><span>תנין</span></button><button class="animal" data-value="כלב" aria-label="ך כלב"><b>ך</b><span>ך סופית</span></button><button class="animal" data-value="מדוזה" aria-label="ם מדוזה"><b>ם</b><span>ם סופית</span></button><button class="animal" data-value="נחש" aria-label="ן נחש"><b>ן</b><span>ן סופית</span></button><button class="animal" data-value="פיל" aria-label="ף פיל"><b>ף</b><span>ף סופית</span></button><button class="animal" data-value="ציפור" aria-label="ץ ציפור"><b>ץ</b><span>ץ סופית</span></button>
 </div>
-<footer><b>עוד דוגמאות</b><button data-value="אלף חיות">אלף חיות</button><button data-value="שׁוּעָל קָטָן">שׁוּעָל קָטָן</button><button data-value="גַּן חַיּוֹת">גַּן חַיּוֹת</button><button data-value="0123456789">ספרות</button></footer>
+<footer><b>עוד דוגמאות</b><button data-value="אלף חיות">אלף חיות</button><button data-value="שׁוּעָל קָטָן">שׁוּעָל קָטָן</button><button data-value="גַּן חַיּוֹת">גַּן חַיּוֹת</button><button data-value="0123456789">ספרות</button>
+<p class="credit">הוכן בסיוע <bdi dir="ltr" lang="en">astra 6.3</bdi></p>
+</footer>
 </main>
 <script>
 const $=s=>document.querySelector(s);
